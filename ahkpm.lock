@@ -56,7 +56,7 @@
     {
       "name": "github.com/pstaszko/AHK_Vanilla",
       "version": "branch:main",
-      "sha": "1f2e348833e5ae7d7cf53e6ce57db399fd9c6d21",
+      "sha": "5ece0a3a5d2f2d5aea64ce6747c21e73266c0f80",
       "installPath": "ahkpm-modules/github.com/pstaszko/AHK_Vanilla",
       "dependencies": {
         "github.com/pstaszko/AHK-Notification": "branch:master",
