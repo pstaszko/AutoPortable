@@ -183,6 +183,7 @@ NewLoadGroups(){
 	g_1_ProgramGroups("FullScreenRDP","imacros")
 	g_1_ProgramGroups("Games","ahk_exe DSPGAME.exe")
 	g_1_ProgramGroups("Games","ahk_exe FarCryNewDawn.exe")
+	g_1_ProgramGroups("Games","ahk_exe Cyberpunk2077.exe")
 	g_1_ProgramGroups("Games","ahk_exe HoloCure.exe")
 	g_1_ProgramGroups("Games","ahk_exe Mars First Logistics.exe")
 	g_1_ProgramGroups("Games","ahk_exe NMS.exe") ;no man's sky
